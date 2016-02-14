@@ -6,5 +6,6 @@
   * [[Methods]]
 * Tutorial
   * [[Internationalization]]
+  * [[How to customize style]]
   * [[How to Contribute]]
   * [[How to Write Extension]]
